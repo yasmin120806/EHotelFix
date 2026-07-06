@@ -1,0 +1,42 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "ehotelfix",
+          "appId": "1:395226438896:android:d2d157ef3f9085b3f73635",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "ehotelfix",
+          "configurations": {
+            "android": "1:395226438896:android:d2d157ef3f9085b3f73635",
+            "ios": "1:395226438896:ios:1ae46b700e32689bf73635",
+            "macos": "1:395226438896:ios:1ae46b700e32689bf73635",
+            "web": "1:395226438896:web:dd442d619128aac2f73635",
+            "windows": "1:395226438896:web:71bea5879976df9df73635"
+          }
+        }
+      }
+    }
+  },
+  "functions": [
+    {
+      "source": "functions",
+      "codebase": "default",
+      "disallowLegacyRuntimeConfig": true,
+      "ignore": [
+        "node_modules",
+        ".git",
+        "firebase-debug.log",
+        "firebase-debug.*.log",
+        "*.local"
+      ],
+      "predeploy": [
+        "npm --prefix \"$RESOURCE_DIR\" run lint"
+      ]
+    }
+  ]
+}

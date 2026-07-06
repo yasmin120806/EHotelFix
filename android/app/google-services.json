@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "395226438896",
+    "project_id": "ehotelfix",
+    "storage_bucket": "ehotelfix.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:395226438896:android:d2d157ef3f9085b3f73635",
+        "android_client_info": {
+          "package_name": "com.example.ehotelfix"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDKHtHFN0DAkckfuYwPmDiZ3FtL0zYxnyI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
